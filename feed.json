@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "templates": [
+    {"id":"gm-001","category":"Good Morning","image":"templates/good-morning.jpg","quote":"सुबह की **पहली किरण** के साथ, आपका दिन **मंगलमय** हो","valid_from":"2026-12-30","valid_to":"2027-12-31"},
+    {"id":"suv-001","category":"Suvichar","image":"templates/suvichar-sunset.jpg","quote":"वक़्त को भी **बदल** कर लाएंगे, मेहनत इतनी करेंगे कि **एक दिन** कामयाबी को अपने कदमों में पाएंगे","valid_from":"2026-12-30","valid_to":"2027-12-31"},
+    {"id":"ny-2027","category":"Festival","image":"templates/new-year.jpg","quote":"**नया साल** मुबारक हो","valid_from":"2026-12-30","valid_to":"2027-01-05"},
+    {"id":"dev-001","category":"Suvichar","image":"templates/devotional.jpg","quote":"ईश्वर ने हमें जो कुछ भी दिया है, वही हमारे लिए **पर्याप्त** है","valid_from":"2026-12-30","valid_to":"2027-12-31"}
+  ]
+}
