@@ -1,10 +1,206 @@
 {
-  "version": 1,
-  "updated": "2026-12-30",
-  "templates": [
-    {"id":"gm-001","category":"Good Morning","image":"templates/good-morning.jpg","quote":"सुबह की **पहली किरण** के साथ, आपका दिन **मंगलमय** हो","valid_from":"2026-12-30","valid_to":"2027-12-31"},
-    {"id":"suv-001","category":"Suvichar","image":"templates/suvichar-sunset.jpg","quote":"वक़्त को भी **बदल** कर लाएंगे, मेहनत इतनी करेंगे कि **एक दिन** कामयाबी को अपने कदमों में पाएंगे","valid_from":"2026-12-30","valid_to":"2027-12-31"},
-    {"id":"ny-2027","category":"Festival","image":"templates/new-year.jpg","quote":"**नया साल** मुबारक हो","valid_from":"2026-12-30","valid_to":"2027-01-05"},
-    {"id":"dev-001","category":"Suvichar","image":"templates/devotional.jpg","quote":"ईश्वर ने हमें जो कुछ भी दिया है, वही हमारे लिए **पर्याप्त** है","valid_from":"2026-12-30","valid_to":"2027-12-31"}
-  ]
+ "version": 2,
+ "updated": "2026-12-30",
+ "templates": [
+  {
+   "id": "t-001",
+   "category": "Good Morning",
+   "image": "templates/good-morning.jpg",
+   "quote": "सुबह की **पहली किरण** के साथ, आपका दिन **मंगलमय** हो",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-002",
+   "category": "Good Morning",
+   "image": "templates/good-morning.jpg",
+   "quote": "**शुभ प्रभात** — आज का दिन आपके लिए **खुशियाँ** लाए",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-003",
+   "category": "Good Morning",
+   "image": "templates/good-morning.jpg",
+   "quote": "उठो, मुस्कुराओ, और **नई शुरुआत** करो",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-004",
+   "category": "Good Morning",
+   "image": "templates/good-morning.jpg",
+   "quote": "सूरज की तरह **चमको**, यही दुआ है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-005",
+   "category": "Suvichar",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "वक़्त को भी **बदल** कर लाएंगे, मेहनत इतनी करेंगे कि **एक दिन** कामयाबी कदमों में होगी",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-006",
+   "category": "Suvichar",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "समझदार व्यक्ति अगर **संबंध** निभाना बंद कर दे, तो समझ लो उसके **आत्मसम्मान** को ठेस पहुँची है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-007",
+   "category": "Suvichar",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "ईश्वर ने जो दिया है, वही **पर्याप्त** है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-008",
+   "category": "Suvichar",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "जो **धैर्य** रखता है, वही **जीतता** है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-009",
+   "category": "Motivation",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "**हार** मत मानो, मंज़िल **करीब** है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-010",
+   "category": "Motivation",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "मेहनत इतनी **खामोशी** से करो कि सफलता **शोर** मचा दे",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-011",
+   "category": "Motivation",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "आज का **संघर्ष**, कल की **ताकत** है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-012",
+   "category": "Motivation",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "सपने वही सच होते हैं, जो **जागकर** देखे जाते हैं",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-013",
+   "category": "Sad",
+   "image": "templates/sad-rain.jpg",
+   "quote": "जिनको हमने **अपना** माना, उन्होंने ही **पराया** कर दिया",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-014",
+   "category": "Sad",
+   "image": "templates/sad-rain.jpg",
+   "quote": "**तन्हाई** में भी तेरी याद **साथ** है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-015",
+   "category": "Sad",
+   "image": "templates/sad-rain.jpg",
+   "quote": "कुछ दर्द **शब्दों** में नहीं, **खामोशी** में होते हैं",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-016",
+   "category": "Sad",
+   "image": "templates/sad-rain.jpg",
+   "quote": "वो **पास** थी, मगर **मेरी** न हो सकी",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-017",
+   "category": "Love",
+   "image": "templates/love.jpg",
+   "quote": "तेरी **मुस्कान** ही मेरी **दुनिया** है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-018",
+   "category": "Love",
+   "image": "templates/love.jpg",
+   "quote": "हर दुआ में **पहला नाम** तेरा है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-019",
+   "category": "Love",
+   "image": "templates/love.jpg",
+   "quote": "तू साथ हो तो **हर मौसम** सुहाना है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-020",
+   "category": "Love",
+   "image": "templates/love.jpg",
+   "quote": "मोहब्बत में **हार** भी **जीत** जैसी लगती है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-021",
+   "category": "Festival",
+   "image": "templates/new-year.jpg",
+   "quote": "**नया साल** मुबारक हो",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-022",
+   "category": "Festival",
+   "image": "templates/new-year.jpg",
+   "quote": "रंगों का त्योहार, **खुशियों** की बहार — **होली** मुबारक",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-023",
+   "category": "Attitude",
+   "image": "templates/devotional.jpg",
+   "quote": "हम **वहाँ** खड़े होते हैं, जहाँ **मामला** बड़ा होता है",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "t-024",
+   "category": "Attitude",
+   "image": "templates/devotional.jpg",
+   "quote": "मेरी **खामोशी** को मेरी **कमजोरी** मत समझना",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-12-31"
+  },
+  {
+   "id": "holi-2027",
+   "category": "Festival",
+   "image": "templates/holi.jpg",
+   "quote": "**होली** की हार्दिक शुभकामनाएँ",
+   "valid_from": "2027-03-01",
+   "valid_to": "2027-03-10"
+  }
+ ]
 }
