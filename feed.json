@@ -1,7 +1,71 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-30",
  "templates": [
+  {
+   "id": "ny27-01",
+   "category": "New Year 2027",
+   "image": "templates/new-year.jpg",
+   "quote": "**2027** मुबारक हो — नया साल, **नई शुरुआत**",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-02",
+   "category": "New Year 2027",
+   "image": "templates/new-year.jpg",
+   "quote": "पुराना साल गया, **सीख** दे गया; नया साल आया, **उम्मीद** ले आया",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-03",
+   "category": "New Year 2027",
+   "image": "templates/good-morning.jpg",
+   "quote": "**नए साल** की पहली सुबह, आपके जीवन में **रोशनी** लाए",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-04",
+   "category": "New Year 2027",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "बीता कल **याद** रहेगा, आने वाला कल **हमारा** होगा — **2027** मुबारक",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-05",
+   "category": "New Year 2027",
+   "image": "templates/devotional.jpg",
+   "quote": "ईश्वर करे **2027** आपके लिए **सुख, शांति** और सफलता लाए",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-06",
+   "category": "New Year 2027",
+   "image": "templates/new-year.jpg",
+   "quote": "हर दिन **जश्न** हो, हर रात **सुकून** — नया साल मुबारक हो",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-07",
+   "category": "New Year 2027",
+   "image": "templates/good-morning.jpg",
+   "quote": "**शुभकामनाएँ** नए साल की — मुस्कान बनी रहे, **मंज़िल** मिलती रहे",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
+  {
+   "id": "ny27-08",
+   "category": "New Year 2027",
+   "image": "templates/suvichar-sunset.jpg",
+   "quote": "नया साल, **नया हौसला** — इस बार सपने **सच** होंगे",
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-07"
+  },
   {
    "id": "t-001",
    "category": "Good Morning",
@@ -164,19 +228,19 @@
   },
   {
    "id": "t-021",
-   "category": "Festival",
+   "category": "New Year 2027",
    "image": "templates/new-year.jpg",
    "quote": "**नया साल** मुबारक हो",
    "valid_from": "2026-12-30",
-   "valid_to": "2027-12-31"
+   "valid_to": "2027-01-07"
   },
   {
    "id": "t-022",
    "category": "Festival",
-   "image": "templates/new-year.jpg",
+   "image": "templates/holi.jpg",
    "quote": "रंगों का त्योहार, **खुशियों** की बहार — **होली** मुबारक",
-   "valid_from": "2026-12-30",
-   "valid_to": "2027-12-31"
+   "valid_from": "2027-03-01",
+   "valid_to": "2027-03-10"
   },
   {
    "id": "t-023",
